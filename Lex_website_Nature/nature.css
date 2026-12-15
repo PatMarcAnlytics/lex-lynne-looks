@@ -1,0 +1,207 @@
+/* ===== Base ===== */
+body {
+    background-color: #F6F0E4;
+    color: #4A5240;
+    font-family: Georgia, serif;
+    margin: 0;
+    line-height: 1.6;
+
+    background-image:
+        url("images/vine-corner.svg"),
+        url("images/vine-corner-flip.svg"),
+        url("images/butterfly.svg"),
+        url("images/dragonfly.svg");
+    background-position:
+        top left,
+        bottom right,
+        bottom 40px left 12%,
+        top 60px right 12%;
+    background-size: 220px, 220px, 100px, 110px;
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+}
+
+h1 {
+    font-family: Georgia, serif;
+    font-weight: normal;
+    letter-spacing: 3px;
+    color: #7E8F6E;
+}
+
+/* ===== Header & logo ===== */
+header {
+    text-align: center;
+    padding: 30px 20px 10px;
+}
+
+.logo {
+    width: 150px;
+    max-width: 100%;
+    height: auto;
+}
+
+.home .logo {
+    width: 280px;
+}
+
+/* ===== Nav buttons ===== */
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 10px 20px 30px;
+}
+
+nav a,
+.button {
+    display: inline-block;
+    text-decoration: none;
+    color: #4A5240;
+    background-color: #E4ECDA;
+    padding: 10px 22px;
+    border: 1.5px solid #7E8F6E;
+    border-radius: 999px;
+    font-family: Georgia, serif;
+    font-size: 0.95rem;
+    letter-spacing: 1px;
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+nav a:hover,
+.button:hover {
+    background-color: #EBDDFB;
+    border-color: #B9A3DD;
+}
+
+/* ===== Main content ===== */
+main {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+/* ===== Home page only ===== */
+.home {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.home main {
+    text-align: center;
+    padding-top: 0;
+}
+
+.home nav {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+    max-width: 320px;
+    margin: 30px auto;
+    padding: 0;
+}
+
+.home nav a {
+    padding: 16px 24px;
+    font-size: 1.1rem;
+}
+
+/* ===== Divider ===== */
+.divider {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    aspect-ratio: 1595 / 140;
+    background-image: url("images/divider.png");
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
+
+/* ===== Footer ===== */
+footer {
+    text-align: center;
+    padding: 30px 20px;
+    font-size: 0.8rem;
+    color: #8E9A80;
+}
+
+/* ===== Menu page ===== */
+details {
+    border-bottom: 1px dashed #B8C4A8;
+    padding: 15px 0;
+}
+
+summary {
+    font-size: 1.2rem;
+    letter-spacing: 1px;
+    color: #7E8F6E;
+    cursor: pointer;
+}
+
+summary::marker {
+    color: #E7A9B9;
+}
+
+details ul {
+    margin: 10px 0 0;
+    padding-left: 20px;
+}
+
+details li {
+    margin-bottom: 6px;
+}
+
+details li::marker {
+    color: #C3B3E0;
+}
+
+/* ===== Gallery page ===== */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+figure {
+    margin: 0;
+}
+
+figure img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 16px;
+    border: 3px solid #E4ECDA;
+}
+
+figcaption {
+    text-align: center;
+    margin-top: 8px;
+    font-style: italic;
+    color: #7E8F6E;
+}
+
+/* ===== Contact list ===== */
+.contact-list {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: flex-start;
+}
+
+/* ===== Phones: smaller decorations, tucked into the corners ===== */
+@media (max-width: 600px) {
+    body {
+        background-size: 110px, 110px, 55px, 60px;
+        background-position:
+            top left,
+            bottom right,
+            bottom 15px left 10px,
+            top 15px right 10px;
+    }
+}
